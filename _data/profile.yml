@@ -9,6 +9,7 @@ positions:
 
 email: "zibowang@sjtu.edu.cn"
 cv_link: /cv.pdf
+cv_en_link: /cv-en.pdf
 gscholar: https://scholar.google.com/citations?user=8YwXZ9gAAAAJ
 github: bobohotshuai
 # twitter: your_twitter_id  # Do not include the '@' symbol
@@ -30,7 +31,7 @@ short_bio: >-
     My research internship at ACE Robotics focuses on egocentric data and simulation infrastructure. Within the ACE-Data-0.5 project, I help develop ACE Simulator so we can design manipulation tasks, collect demonstrations, and compare robot policies on the same tasks under repeatable conditions.
   </p>
   <p>
-    Alongside my work at ACE, I am a research intern in Prof. Bo Zhao's MINT lab at Shanghai Jiao Tong University. My project, EgoHandTracker, explores how nearby frames and additional camera views can help track hands in 3D from first-person video, even when an object hides the fingers from view.
+    Alongside my work at ACE, I am a research intern in Prof. Bo Zhao's MINT lab at Shanghai Jiao Tong University. My project, EgoHandTracker, explores how nearby frames and additional camera views can help track hands in 3D from egocentric video, even when an object hides the fingers from view.
   </p>
 
 portrait_url: /assets/images/photos/portrait_formal.png
@@ -53,7 +54,7 @@ internship:
   logo: /sjtu.jpeg
   position: Research Intern
   supervisor: Prof. Bo Zhao
-  date: Present
+  date: 2026.10 - present
 
 # experience:
 # - name: Peking University
