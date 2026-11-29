@@ -1,4 +1,109 @@
 @charset "utf-8";
+:root {
+    color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+    color-scheme: dark;
+}
+
+.theme-toggle {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #c8ced5;
+    border-radius: 50%;
+    background: transparent;
+    color: #343a40;
+    font-size: 1.45rem;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.theme-toggle:hover {
+    background: #e2e6ea;
+}
+
+.theme-toggle:focus-visible {
+    outline: 3px solid #007bff;
+    outline-offset: 3px;
+}
+
+.theme-icon-sun,
+[data-theme="dark"] .theme-icon-moon {
+    display: none;
+}
+
+[data-theme="dark"] .theme-icon-sun {
+    display: inline;
+}
+
+[data-theme="dark"] body.bg-light {
+    background-color: #14191f !important;
+    color: #e3e8ee;
+}
+
+[data-theme="dark"] .bg-white,
+[data-theme="dark"] .card,
+[data-theme="dark"] .modal-content {
+    background-color: #202730 !important;
+    color: #e3e8ee;
+}
+
+[data-theme="dark"] .navbar {
+    background-color: rgba(25, 31, 39, 0.94) !important;
+}
+
+[data-theme="dark"] a {
+    color: #8bc5ff;
+}
+
+[data-theme="dark"] a:hover {
+    color: #c3e1ff;
+}
+
+[data-theme="dark"] .text-muted {
+    color: #b0bcc9 !important;
+}
+
+[data-theme="dark"] .text-dark,
+[data-theme="dark"] .text-body,
+[data-theme="dark"] .navbar-light .navbar-brand,
+[data-theme="dark"] .navbar-light .navbar-nav .active > .nav-link {
+    color: #f1f4f8 !important;
+}
+
+[data-theme="dark"] mark {
+    background-color: #3a3c2d;
+    color: #eee6ba;
+}
+
+[data-theme="dark"] .navbar-light .navbar-nav .nav-link,
+[data-theme="dark"] .navbar-light .navbar-toggler,
+[data-theme="dark"] .theme-toggle {
+    color: #c6d0db;
+}
+
+[data-theme="dark"] .theme-toggle,
+[data-theme="dark"] .navbar-toggler,
+[data-theme="dark"] .border-top,
+[data-theme="dark"] .border-bottom,
+[data-theme="dark"] .border {
+    border-color: #3c4856 !important;
+}
+
+[data-theme="dark"] .theme-toggle:hover {
+    background: #354252;
+}
+
+[data-theme="dark"] .nav-pills .nav-link.active {
+    background-color: #2466aa;
+    color: #fff;
+}
+
+[data-theme="dark"] .theme-toggle:focus-visible {
+    outline-color: #8bc5ff;
+}
+
 body {
     font-family: "Lato", sans-serif;
     font-weight: 400;
