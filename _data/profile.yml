@@ -39,19 +39,20 @@ portrait_url: /assets/images/photos/portrait_formal.png
 
 education:
 - name: Shanghai Jiao Tong University
-  logo: /sjtu.jpeg
+  logo: /assets/images/badges/sjtu-transparent.png
   position: Mechanical Engineering
   date: 2024 - present
 
 internship:
 - name: ACE Robotics
-  logo: /ace.png
+  logo: /assets/images/badges/ace-transparent.png
+  logo_wide: true
   dept: Environmental Data Acquisition R&D Department
   position: Research Intern
   supervisor: Prof. Liang Pan
   date: 2026.07 - present
 - name: Shanghai Jiao Tong University
-  logo: /sjtu.jpeg
+  logo: /assets/images/badges/sjtu-transparent.png
   position: Research Intern
   supervisor: Prof. Bo Zhao
   date: 2026.10 - present
