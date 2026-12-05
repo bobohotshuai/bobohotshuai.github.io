@@ -46,7 +46,6 @@ education:
 internship:
 - name: ACE Robotics
   logo: /assets/images/badges/ace-transparent.png
-  logo_wide: true
   dept: Environmental Data Acquisition R&D Department
   position: Research Intern
   supervisor: Prof. Liang Pan
