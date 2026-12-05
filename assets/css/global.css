@@ -128,9 +128,14 @@ h1, h2, h3, h4, h5, h6,
 
 .institution-logo {
     display: block;
-    width: auto;
-    height: 28px;
+    width: 56px;
+    height: auto;
     object-fit: contain;
+}
+
+.institution-logo-sjtu {
+    width: 40px;
+    height: 40px;
 }
 
 [data-theme="dark"] .institution-logo {
