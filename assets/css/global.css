@@ -145,6 +145,12 @@ h1, h2, h3, h4, h5, h6,
     filter: brightness(1.6) saturate(0.85);
 }
 
+/* Compensate for the circular seal's fine strokes at text size. */
+.experience-logo[src$="/sjtu-transparent.png"] {
+    height: 13px;
+    height: 1.15cap;
+}
+
 .no-break {
     white-space: nowrap;
 }
