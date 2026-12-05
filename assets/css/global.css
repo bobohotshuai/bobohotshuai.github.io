@@ -120,35 +120,25 @@ h1, h2, h3, h4, h5, h6,
     line-break: unset;
 }
 
-.experience-item {
-    align-items: baseline;
-}
-
-.experience-logo-slot {
+.institution-logos {
     display: flex;
     align-items: center;
-    justify-content: center;
-    width: 28px;
-    flex-shrink: 0;
+    gap: 20px;
 }
 
-.experience-logo {
+.institution-logo {
     display: block;
     width: auto;
-    height: 0.72em;
-    height: 1cap;
-    max-width: 28px;
+    height: 28px;
     object-fit: contain;
 }
 
-[data-theme="dark"] .experience-logo {
+[data-theme="dark"] .institution-logo {
     filter: brightness(1.6) saturate(0.85);
 }
 
-/* Compensate for the circular seal's fine strokes at text size. */
-.experience-logo[src$="/sjtu-transparent.png"] {
-    height: 13px;
-    height: 1.15cap;
+[data-theme="dark"] .institution-logo-sjtu {
+    filter: brightness(2.5) saturate(0.5);
 }
 
 .no-break {

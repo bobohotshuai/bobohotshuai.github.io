@@ -9,12 +9,7 @@
                             <h6>Education</h6>
                             <ul class="list-unstyled mb-1">
                                 {% for item in site.data.profile.education %}
-                                <li class="media experience-item mb-1">
-                                    {% if item.logo %}
-                                    <span class="experience-logo-slot mr-2">
-                                        <img src="{{ item.logo | relative_url }}" alt="{{ item.name }}" class="experience-logo">
-                                    </span>
-                                    {% endif %}
+                                <li class="media mb-1">
                                     <div class="media-body">
                                         <div>{{ item.name }}</div>
                                         <div class="small">{{ item.dept }}</div>
@@ -31,12 +26,7 @@
                             <h6 class="mt-3">Internship</h6>
                             <ul class="list-unstyled mb-1">
                                 {% for item in site.data.profile.internship %}
-                                <li class="media experience-item mb-1">
-                                    {% if item.logo %}
-                                    <span class="experience-logo-slot mr-2">
-                                        <img src="{{ item.logo | relative_url }}" alt="{{ item.name }}" class="experience-logo">
-                                    </span>
-                                    {% endif %}
+                                <li class="media mb-1">
                                     <div class="media-body">
                                         <div>{{ item.name }}</div>
                                         <div class="small">{{ item.dept }}</div>
@@ -52,6 +42,10 @@
                                 {% endfor %}
                             </ul>
                             {% endif %}
+                            <div class="institution-logos mt-4">
+                                <img src="{{ '/assets/images/badges/sjtu-transparent.png' | relative_url }}" alt="Shanghai Jiao Tong University" class="institution-logo institution-logo-sjtu">
+                                <img src="{{ '/assets/images/badges/ace-transparent.png' | relative_url }}" alt="ACE Robotics" class="institution-logo">
+                            </div>
                         </div>
                     </div>
                     {% endif %}
@@ -62,12 +56,7 @@
                             <h6>Experience</h6>
                             <ul class="list-unstyled mb-1">
                                 {% for item in site.data.profile.experience %}
-                                <li class="media experience-item mb-1">
-                                    {% if item.logo %}
-                                    <span class="experience-logo-slot mr-2">
-                                        <img src="{{ item.logo | relative_url }}" alt="{{ item.name }}" class="experience-logo">
-                                    </span>
-                                    {% endif %}
+                                <li class="media mb-1">
                                     <div class="media-body">
                                         <div>{{ item.name }}</div>
                                         <div class="small">{{ item.dept }}</div>
