@@ -120,20 +120,24 @@ h1, h2, h3, h4, h5, h6,
     line-break: unset;
 }
 
+.experience-item {
+    align-items: baseline;
+}
+
 .experience-logo-slot {
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 33px;
-    height: 24px;
+    width: 28px;
     flex-shrink: 0;
 }
 
 .experience-logo {
     display: block;
     width: auto;
-    height: 14px;
-    max-width: 33px;
+    height: 0.72em;
+    height: 1cap;
+    max-width: 28px;
     object-fit: contain;
 }
 
