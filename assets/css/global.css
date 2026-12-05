@@ -124,7 +124,7 @@ h1, h2, h3, h4, h5, h6,
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 42px;
+    width: 33px;
     height: 24px;
     flex-shrink: 0;
 }
@@ -132,8 +132,8 @@ h1, h2, h3, h4, h5, h6,
 .experience-logo {
     display: block;
     width: auto;
-    height: 18px;
-    max-width: 42px;
+    height: 14px;
+    max-width: 33px;
     object-fit: contain;
 }
 
