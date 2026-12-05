@@ -128,7 +128,8 @@ h1, h2, h3, h4, h5, h6,
 }
 
 .experience-logo-wide {
-    width: 56px;
+    width: 18px;
+    height: auto;
 }
 
 [data-theme="dark"] .experience-logo {
